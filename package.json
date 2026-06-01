@@ -9,9 +9,9 @@
     "test:coverage": "vitest --coverage"
   },
   "devDependencies": {
-    "vitest": "^1.0.0",
-    "@vitest/ui": "^1.0.0",
-    "@vitest/coverage-v8": "^1.0.0",
+    "vitest": "^4.1.8",
+    "@vitest/ui": "^4.1.8",
+    "@vitest/coverage-v8": "^4.1.8",
     "jsdom": "^23.0.0"
   }
 }
